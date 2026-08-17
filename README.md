@@ -6,7 +6,7 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 
-EventWiSE is an award-winning, end-to-end event orchestration and hackathon management ecosystem designed to handle complex administrative challenges automatically. By combining **algorithmic team matching**, **real-time statistical anomaly detection**, and **automated secure access routing**, EventWiSE shifts the operational burden away from organizers, ensuring a transparent, fair, and seamless hackathon experience.
+ HackSphere is an award-winning, end-to-end event orchestration and hackathon management ecosystem designed to handle complex administrative challenges automatically. By combining **algorithmic team matching**, **real-time statistical anomaly detection**, and **automated secure access routing**,  HackSphere shifts the operational burden away from organizers, ensuring a transparent, fair, and seamless hackathon experience.
 
 ---
 
@@ -21,7 +21,7 @@ EventWiSE is an award-winning, end-to-end event orchestration and hackathon mana
 
 ---
 
-## 💡 The Problem & The EventWiSE Solution
+## 💡 The Problem & The  HackSphere Solution
 
 | Pain Point in Hackathons | The EventWiSE Solution |
 | :--- | :--- |
